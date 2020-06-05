@@ -8,7 +8,7 @@ Generative pattern-oriented framework
 
 ## Topics
 
-1. [**Patterns** and **instances** of pattern](./patterns-and-instances-of-pattern)
+1. [**Patterns** and **instances** of pattern](./patterns-and-instances)
 
    * [Getting started with patterns](./getting-started-with-patterns), **getting started at all !**
 1. Pattern **processor(s)**
