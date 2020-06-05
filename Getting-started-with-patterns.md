@@ -9,7 +9,7 @@ Follow the steps below :
 
 Creates a custom `motif` pattern's folder and file.
 
-* [`api/motif.create`](./api/create)
+* [`motif.create`](./motif-create)
 
 ```js
 /**
