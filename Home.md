@@ -2,6 +2,8 @@
 
 Generative pattern-oriented framework
 
+## Topics
+
 1. `motif` and instances of a `motif`
 1. The `motif`'s processor(s)
 1. `motif` occurences :
