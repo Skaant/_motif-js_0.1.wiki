@@ -8,16 +8,20 @@ Generative pattern-oriented framework
 
 ## Topics
 
-1. **Patterns** (`motif`) and **instances** of a pattern
+1. [**Patterns** and **instances** of pattern](./patterns-and-instances-of-pattern)
+
+   * [Getting started with patterns](./getting-started-with-patterns), **getting started at all !**
 1. Pattern **processor(s)**
-1. Pattern **occurrences** :
+1. Pattern **occurrences**
 
    * Specifications for file name & folder path `_motifs/<motif_id>/<motif_id>.motif.js`
    * Specifications for the `*.motif.js` file content format
 1. Pattern documentation routine
+
    * The **project's table of patterns**
    * *Calling pattern instances'* documentation routine
 1. Pattern test routine
+
    * *Calling pattern instances'* test routine
-1. [Implicit patterns : definition and list](./implicit-patterns)
-1. [Context patterns and bundles : definition and lists](./context-patterns-and-bundles)
+1. [**Implicit patterns** : definition and list](./implicit-patterns)
+1. [**Context patterns** and **bundles** : definitions and lists](./context-patterns-and-bundles)
