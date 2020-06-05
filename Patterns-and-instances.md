@@ -21,7 +21,7 @@ A pattern somehow lives in the recurring traits that can be found in its occurre
 > [Descriptive form] preserves the  instructional  nature of patterns, as a cache of known solutions to recurring design problems. [\[1\]][1]
 
 ### Practically
-About the `motif` pattern and its instances, recurring traits can be found in the `motif.create` factory :
+About the `motif` pattern and its instances, recurring traits can be found in the `motif.create` factory
 
 ```js
 motif.create(path, id, options = {})
@@ -47,7 +47,7 @@ Every pattern defined is an implementation of the `motif` specifications.
 
 ## How to use patterns ?
 
-Patterns are implemented as a standard javascript `class` and can be instantiated using
+Patterns are implemented as a standard javascript `Object` and can be instantiated using
 [`motif.create`](motif-create).
 
 For pattern usage, please see the tutorial : [Getting started with patterns](./getting-started-with-patterns).
