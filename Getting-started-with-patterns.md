@@ -7,22 +7,13 @@ Follow the steps below :
 
 ## Instantiate a pattern
 
-Creates a custom `motif` pattern's folder and file.
+Creates a custom `motif` pattern's folder and file using [`p-new`](./pattern-create).
 
-* [`motif.create`](./motif-create)
+```bash
+node index p-new <path> <id>
 
-```js
-/**
- * @throw Error on `fs` exception.
- */
-(path, id, ?options) =>
-
-  /**
-   * Creates a `<path>/_motifs/<id>/<id>.motif.js` file.
-   * 
-   * This syntax is the basic and the only required to
-   *  get into `motif.js`. */
-  true
+# Example
+node index p-new . motif
 ```
 
 ## Retrieve patterns
