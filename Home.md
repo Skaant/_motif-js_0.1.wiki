@@ -19,5 +19,5 @@ Generative pattern-oriented framework
    * *Calling pattern instances'* documentation routine
 1. Pattern test routine
    * *Calling pattern instances'* test routine
-1. [Implicit patterns](./implicit-patterns) : list
-1. [Context patterns](./context-patterns) : packages, lists
+1. [Implicit patterns : definition and list](./implicit-patterns)
+1. [Context patterns and bundles : definition and lists](./context-patterns-and-bundles)
