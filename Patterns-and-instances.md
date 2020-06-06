@@ -19,37 +19,39 @@ The `motif.js` framework has the main purpose to add a second _active-specificat
 
 The main uses of a pattern as defined by [the `motif` pattern](the-motif-pattern) are :
 
-### Interoperability
+* Interoperability
 
-* Defines a standard format of properties
-* Defines a standard format of folders & files
+   * Defines a standard format of properties
+   * Defines a standard format of folders & files
 
-### Specifications
+* Specifications
 
-* Description
-* Tests
+   * Description
+   * Tests
 
-### Externalization 
+* Externalization 
 
-* Generates documentation (ex: readme, wiki, jam stack ...)
-* Logs build & tests outputs
+   * Generates documentation (ex: readme, wiki, jam stack ...)
+   * Logs build & tests outputs
 
-### Automation
+* Automation
 
-* Commands for : creation, diagnostic, processing
+   * Commands for : creation, diagnostic, processing
 
-### Scope coverage
+* Scope coverage
 
-* Recursive sub-folders tree exploration
-* Commands can be run in any folder as an independent scope
+   * Recursive sub-folders tree exploration
+   * Commands can be run in any folder as an independent scope
+
+### How to use patterns ?
+
+For pattern usage, please see the tutorial : [Getting started with patterns](./getting-started-with-patterns).
 
 ## The `motif` pattern
 
 *I chose the "motif" word only to make this expression understandable.*
 
-The `motif.js` framework's top-level pattern is simply `motif`, a simple instance of the pattern it specifies. 
-
-Its only specificity is that its interface serves as an entry-point for the framework scripts. Apart from that, **it's a simple instance of the pattern it specifies**.
+The `motif.js` framework's top-level pattern is simply `motif`, **an instance of the pattern it specifies**.
 
 ## Instances of pattern
 A pattern somehow lives in the recurring traits that can be found in its occurrences : **instances**.
@@ -70,12 +72,5 @@ Example of instantiation without option :
 ```js
 motif.create('/server/templates', 'template.fragment')
 ```
-
-## How to use patterns ?
-
-Patterns are implemented as a standard javascript `Object` and can be instantiated using
-[`motif.create`](motif-create).
-
-For pattern usage, please see the tutorial : [Getting started with patterns](./getting-started-with-patterns).
 
 [1]: https://www.researchgate.net/publication/3981737_Generative_design_patterns "Generative design patterns publication"
