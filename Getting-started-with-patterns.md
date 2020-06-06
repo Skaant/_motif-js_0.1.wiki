@@ -7,13 +7,14 @@ Follow the steps below :
 
 ## Instantiate a pattern
 
-Creates a custom `motif` pattern's folder and file using [`p-new`](./pattern-create).
+Creates a custom `motif` pattern's folder and file using [`motif new`](./motif-new).
 
 ```bash
-node index p-new <path> <id>
+npm start motif new <path> <id>
 
-# Example
-node index p-new . motif
+# Examples
+npm start motif new . enum
+npm start motif new ./client component
 ```
 
 ## Retrieve patterns
