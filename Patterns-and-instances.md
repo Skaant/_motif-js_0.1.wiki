@@ -9,16 +9,50 @@ These individuals are named ***instances***.
 ## What does a pattern ?
 A pattern is first *descriptive* [\[1\]][1].
 
+> [Descriptive form] preserves the  instructional  nature of patterns, as a cache of known solutions to recurring design problems. [\[1\]][1]
+
 > Design patterns provide a common design lexicon, and communicate both the structure of a design and the reasoning  behind it. [\[1\]][1]
 
-The `motif.js` framework has the main purpose to standardize patterns implementations across your or your group's projects; in order to re-use, test and document these in an automatic way.
+The `motif.js` framework has the main purpose to add a second _active-specification_ dimension to patterns implementations across your or your group's projects; in order to re-use, test and document these in an automatic way.
 
 *`motif.js` make the patterns speak !*
 
-## Instances of pattern
-A pattern somehow lives in the recurring traits that can be found in its occurrences : the instances.
+The main uses of a pattern as defined by [the `motif` pattern](the-motif-pattern) are :
 
-> [Descriptive form] preserves the  instructional  nature of patterns, as a cache of known solutions to recurring design problems. [\[1\]][1]
+### Interoperability
+
+* Defines a standard format of properties
+* Defines a standard format of folders & files
+
+### Specifications
+
+* Description
+* Tests
+
+### Externalization 
+
+* Generates documentation (ex: readme, wiki, jam stack ...)
+* Logs build & tests outputs
+
+### Automation
+
+* Commands for : creation, diagnostic, processing
+
+### Scope coverage
+
+* Recursive sub-folders tree exploration
+* Commands can be run in any folder as an independent scope
+
+## The `motif` pattern
+
+*I chose the "motif" word only to make this expression understandable.*
+
+The `motif.js` framework's top-level pattern is simply `motif`, a simple instance of the pattern it specifies. 
+
+Its only specificity is that its interface serves as an entry-point for the framework scripts. Apart from that, **it's a simple instance of the pattern it specifies**.
+
+## Instances of pattern
+A pattern somehow lives in the recurring traits that can be found in its occurrences : **instances**.
 
 ### Practically
 About the `motif` pattern and its instances, recurring traits can be found in the `motif.create` factory
@@ -36,14 +70,6 @@ Example of instantiation without option :
 ```js
 motif.create('/server/templates', 'template.fragment')
 ```
-
-## The `motif` pattern
-
-*I chose the "motif" word only to make this expression understandable.*
-
-The key pattern is `motif` and all patterns (even itself) must meet its specifications.
-
-Every pattern defined is an implementation of the `motif` specifications.
 
 ## How to use patterns ?
 
