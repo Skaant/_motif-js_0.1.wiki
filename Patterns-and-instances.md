@@ -21,7 +21,7 @@ The `motif.js` framework has the main purpose to add a second _active-specificat
 
 Currently there is three fields of application for specifications, and in general for patterns :
 
-1. File system,
+1. [File system (Managing patterns with files and folders)](#managing-patterns-with-files-and-folders),
 2. Testing,
 3. Documentation.
 
@@ -88,7 +88,7 @@ The main motivations of a pattern as defined by [the `motif` pattern](the-motif-
 
 For pattern usage, please see the tutorial : [Getting started with patterns](./getting-started-with-patterns).
 
-## The `motif` pattern
+## Understanding the `motif` pattern
 
 *I chose the "motif" word only to make this expression understandable.*
 
