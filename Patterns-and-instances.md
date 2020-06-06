@@ -69,10 +69,11 @@ module.exports = {
 motifMotif.scope // Returns `/`
 ```
 
-#### Occurrences
+#### Files occurrences
 
-From a purely file-system aspect, an instance occurs following this regular expression : `/(?:.*)\/_motifs\/(.*)\/(?:.*)motif.js/`.
+From a purely *file-system aspect*, an instance occurs following this regular expression : `/(?:.*)\/_motifs\/(.*)\/(?:.*)motif.js/`.
 
+*This point is more related to [instances](#instances-of-pattern).*
 
 ### Motivations
 The main motivations of a pattern as defined by [the `motif` pattern](the-motif-pattern) :
