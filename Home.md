@@ -7,7 +7,7 @@ Generative pattern-oriented framework
 *It's alright ! `motif` is the only french word used in this project*.
 
 ## What does patterns ?
-See [`motif.motif._commands`](https://github.com/Skaant/motif-js/blob/master/_commands/index.js) for a detailed list of features.
+See [`motif.motif._commands`](https://github.com/Skaant/motif-js/blob/master/_commands/index.js) for the index of commands.
 
 `/** List of motif.motif._commands */`
 
