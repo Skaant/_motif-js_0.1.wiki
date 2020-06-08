@@ -1,5 +1,7 @@
 A *processor* is the logic that process pattern instances.
 
+It can be whatever from a simple javascript function (example : `motif._processors.list`), to CLI (ex: `explorer._processors.cli`) or even maybe a VRI ...
+
 > Are processors necessarily pattern-specific ?
 > How could we associate them to multiple patterns ?
 
