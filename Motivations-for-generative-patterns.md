@@ -1,0 +1,1 @@
+> [Generative design patterns that generate code] reduce implementation time, are less prone to programmer error, promote rapid prototyping and code reuse, support performance tuning, and provide better overall software engineering benefits. [1]
