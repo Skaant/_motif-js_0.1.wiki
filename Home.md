@@ -7,16 +7,24 @@ Generative pattern-oriented framework
 *It's alright ! `motif` is the only french word used in this project*.
 
 ## What does patterns ?
-See [`motif.motif._commands`](https://github.com/Skaant/motif-js/blob/master/_commands/index.js) for the index of commands.
+Patterns serve a whole lot of, and infinitely adaptable, different purposes.
+
+The `motif.js` framework is an implementation of the generative patterns concept, and so on **its main purpose is to create operational code**. But it does also package a variety of built-in features in the place of **commands**.
+
+Commands can be browsed through the explorer.
+
+While every pattern can implements its custom explorer, **`motif` exposes a generalist engine on which run its own explorer, as the `motif.js` application's entrypoint**.
+
+*Please see the `motif.explorer` documentation for the list of commands.*
 
 `/** List of motif.motif._commands */`
 
 ## How to use patterns ?
 *See [How to use patterns ?](how-to-use-patterns) for the full tutorial.*
 
-1. The **EXPLORER** (H! program)
-2. The **CONSTRUCTORS**
-3. The **PROCESSORS**
+1. The `explorer` series, (including the H! program)
+2. The `constructor` series
+3. The `processor` series
 
    * Programs' logic
    * Test
