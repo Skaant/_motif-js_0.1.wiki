@@ -22,9 +22,19 @@ While every pattern can implements its custom explorer, **`motif` exposes a gene
 ## How to use patterns ?
 *See [How to use patterns ?](how-to-use-patterns) for the full tutorial.*
 
-1. The `explorer` series, (including the H! program)
-2. The `constructor` series
-3. The `processor` series
+As previously said, `motif.js` pattern are not only descriptive. Let's see how.
+
+There is multiple interactive composable parts shared between packages, and so on, bundled with `motif motif`.
+
+1. **The `explorer` series**
+
+   Say `hi` to the program.
+
+   ```bash
+   npm start motif hi
+   ```
+2. **The `constructor` series**
+3. **The `processor` series**
 
    * Programs' logic
    * Test
