@@ -6,6 +6,20 @@ Generative pattern-oriented framework
 
 *It's alright ! `motif` is the only french word used in this project*.
 
+## What does patterns ?
+
+`/** List of motif.motif._commands */`
+
+## How to use patterns ?
+
+1. The **EXPLORER** (H! program)
+2. The **CONSTRUCTORS**
+3. The **PROCESSORS**
+
+   * Test
+   * Document
+   * Reports
+
 ## Topics
 
 1. [**Patterns** and **instances** of pattern](./patterns-and-instances)
