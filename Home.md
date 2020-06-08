@@ -16,6 +16,7 @@ Generative pattern-oriented framework
 2. The **CONSTRUCTORS**
 3. The **PROCESSORS**
 
+   * Programs' logic
    * Test
    * Document
    * Reports
