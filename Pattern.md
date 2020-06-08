@@ -21,4 +21,4 @@ As stated, to operates from *descriptive form (1) to operational code (3), we mu
 
 Ideally, a program should work only by connecting patterns together, inside a global/meta pattern processor that can be exposed through the commands, and its explorer.
 
-See [How to use patterns](how-to-use-patterns) for a detailed list of [pattern concept's `motif` implementation]'s fields of application.
+*See [How to use patterns](how-to-use-patterns) for a detailed list of [pattern concept's `motif` implementation]'s fields of application.*
