@@ -2,9 +2,7 @@ A ***pattern*** describes a repetition of traits shared by a set of different in
 
 These individuals are named ***instances***.
 
-*In architecture, ...*
-
-*In computer science, ...*
+*See [concept's origins](#concepts-origins) in architecture, and computer science.*
 
 ## What does a pattern ?
 A pattern is first *descriptive* [\[1\]][1].
