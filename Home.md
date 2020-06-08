@@ -26,15 +26,15 @@ As previously said, `motif.js` pattern are not only descriptive. Let's see how.
 
 There is multiple interactive composable parts shared between packages, and so on, bundled with `motif motif`.
 
-1. **The `explorer` series**
+### The `hi explorer`
 
-   Say `hi` to the program.
+1. Say `hi` to the `motif` pattern :
 
    ```bash
    npm start motif hi
    ```
-2. **The `constructor` series**
-3. **The `processor` series**
+### The `constructor` series
+### The `processor` series
 
    * Programs' logic
    * Test
