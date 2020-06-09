@@ -1,6 +1,6 @@
-*Generated Tue Jun 09 2020 14:16:32 GMT+0200*
+*Generated Tue Jun 09 2020 14:58:03 GMT+0200*
 
-* Number of patterns identified : 10
+* Number of patterns identified : 9
 
 ## Patterns by id alphabetical order
 
@@ -13,7 +13,6 @@
 * [folder](#folder)
 * [motif](#motif)
 * [processor](#processor)
-* [false](#false)
 
 
 ## `command`
@@ -99,14 +98,6 @@ Processors are **engines that process instances** in all sort of manners.
 
 These are mainly use inside `_motifs/<motif_id>/_processors` folders.
 
-
-
-
-
-
-## `false`
-
-*No description for this pattern yet.*
 
 
 
