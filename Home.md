@@ -7,7 +7,7 @@ Generative pattern-oriented framework
 *It's alright ! `motif` is the only french word used in this project*.
 
 ## What does patterns ?
-Patterns serve a whole lot of, and infinitely adaptable, different purposes.
+Patterns serve a whole lot of different, and infinitely adaptable, purposes.
 
 The `motif.js` framework is an implementation of the generative patterns concept, and so on **its main purpose is to create operational code**. But it does also package a variety of built-in features in the place of **commands**.
 
