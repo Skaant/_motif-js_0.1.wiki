@@ -1,32 +1,30 @@
+*Generated Tue Jun 09 2020 14:16:32 GMT+0200*
+
+* Number of patterns identified : 10
 
 ## Patterns by id alphabetical order
 
-
-## command
-
-Commands are used through the commande-line interface. It is mostly used for debug and client CLI.
-
-
-
-
-
-## config
-
-*No description for this pattern yet.*
+* [command](#command)
+* [config](#config)
+* [constructor](#constructor)
+* [enum](#enum)
+* [explorer](#explorer)
+* [file](#file)
+* [folder](#folder)
+* [motif](#motif)
+* [processor](#processor)
+* [false](#false)
 
 
+## `command`
 
-
-
-## constructor
-
-*No description for this pattern yet.*
+Commands are used through the commande-line interface. Main use is DEBUG.
 
 
 
 
 
-## enum
+## `config`
 
 *No description for this pattern yet.*
 
@@ -34,7 +32,7 @@ Commands are used through the commande-line interface. It is mostly used for deb
 
 
 
-## explorer
+## `constructor`
 
 *No description for this pattern yet.*
 
@@ -42,7 +40,7 @@ Commands are used through the commande-line interface. It is mostly used for deb
 
 
 
-## file
+## `enum`
 
 *No description for this pattern yet.*
 
@@ -50,7 +48,24 @@ Commands are used through the commande-line interface. It is mostly used for deb
 
 
 
-## folder
+## `explorer`
+
+
+Explorers are interfaces between the `motif.js` framework and users/consumers.
+
+The first historical explorer, used for DEV, is the `cli.explorer`.
+
+Other explorers to be implemented are :
+* `web.explorer`
+* `api.explorer`
+* **Ideally,** `game.explorer`
+
+
+
+
+
+
+## `file`
 
 *No description for this pattern yet.*
 
@@ -58,22 +73,40 @@ Commands are used through the commande-line interface. It is mostly used for deb
 
 
 
-## motif
+## `folder`
+
+*No description for this pattern yet.*
+
+
+
+
+
+## `motif`
 
 *No description for this pattern yet.*
 
 
 ### Explorers
 
-* hi
+* `hi`
+
+
+
+## `processor`
+
+
+Processors are **engines that process instances** in all sort of manners.
+
+These are mainly use inside `_motifs/<motif_id>/_processors` folders.
 
 
 
 
-## processor
+
+
+## `false`
 
 *No description for this pattern yet.*
-
 
 
 
