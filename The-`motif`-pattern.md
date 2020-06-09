@@ -26,4 +26,10 @@ It would be more secure for the `motif` pattern not to hold too much features.
 
 ### `motif` instance specification
 
-The same way, **all patterns' instances are `motif` instances** and so on, **they must meet the `motif.instance.spec`.**
+By the way, in the absolute all patterns' instances are `motif` instances.
+
+For the sake of understanding, let's split the instance and its implementation.
+
+An `instance` is a pattern manipulated by the `motif.js` framework, but it serves as an interface between users and the implementation.
+
+Implementation is the generated operational code.
