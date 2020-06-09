@@ -8,7 +8,9 @@ This assertion is well implemented by most OOP, where all classes are specializa
 
 > Everything is patterns
 
-There is necessarily a moment where **the snake bite its tail** ...
+Even patterns are pattern !
+
+There is necessarily a moment **when the snake bite its tail** ...
 
 A moment where what is defined is also what is defining : this is the `motif` pattern.
 
