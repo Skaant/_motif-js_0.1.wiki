@@ -1,6 +1,6 @@
 A *pattern* describes a **repetition of traits** shared by a set of individuals : its **instances**.
 
-It is made of three parts :
+Patterns is made of three parts :
 
 * Pattern definition (description, configuration ...)
 * Pattern instances
