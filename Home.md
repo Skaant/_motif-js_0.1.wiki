@@ -20,21 +20,29 @@ The `motif.js` framework is an implementation of the generative patterns concept
    * Instantiate patterns using `_constructors` *(see, [Why not simply use `class`](Why-not-simply-use-`class`))*
    * Check instances conformity to pattern's `_specs`, to reduce breaking changes pop
 
-1. **A global, but more conceptual, framework's purpose is to make code alive.**
+1. **A more conceptual framework's purpose is to make code alive.**
 
    Code can be *felt and formed* through [commands](command) exposed by explorers and which implement :
 
    * The action of *retrieving* (list, get ...),
+   * The action of *displaying* (CLI, documentation, graphics ...),
    * The action of *updating content* (1..*),
    * The action of *updating location* (1..*).
 
-1. **Identify patterns to concentrate attention in unique processors.**
+1. Concretely, patterns does :
+
+   * **Manage [themselves and their] instances** (create new, update, list, delete ...),
+   * **Test instances**,
+   * **Document instances**,
+   * **Combine themselves by consuming each others' services**.
+
+1. **They identify patterns to concentrate attention in unique processors.**
 
    *Jewel-code*
 
    Which accelerates code generation, is less prone to errors (by reducing repetition), and handle changes in a way more agile manner.
 
-1. **Black-box patterns by encapsulating logic (other patterns relations) and providing documentation**
+1. **They also aim to black-box the logic (association others patterns' services) to answer specific and clear requirements.**
 
 ## How to use patterns ?
 *See [How to use patterns ?](how-to-use-patterns) for the full tutorial.*
