@@ -13,3 +13,4 @@
    * Generate documentation (notably, the `Table-of-patterns.md` file)
    * Aggregate new project's patterns
 * Some patterns should support deployment tasks
+* `spec` should be specialized with : `motif`, `instance`, `processor`.
