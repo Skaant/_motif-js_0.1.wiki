@@ -29,16 +29,16 @@ The `motif.js` framework is an implementation of the generative patterns concept
    * The action of *updating content* (1..*),
    * The action of *updating location* (1..*).
 
-1. Concretely, patterns does :
+1. **Concretely, patterns does :**
 
    * **Manage [themselves and their] instances** (create new, update, list, delete ...),
-   * **Test instances**,
+   * **Test instances** against specifications (the `.spec.js` file, used mainly for unit testing).
    * **Document instances**,
    * **Combine themselves by consuming each others' services**.
 
-1. **They identify patterns to concentrate attention in unique processors.**
+1. **They identify concepts to define a glossary and to focus attention on unique processors.**
 
-   *Jewel-code*
+   *It could introduce the concept of code jewel.*
 
    Which accelerates code generation, is less prone to errors (by reducing repetition), and handle changes in a way more agile manner.
 
