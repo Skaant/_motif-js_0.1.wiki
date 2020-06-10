@@ -9,15 +9,30 @@ Generative pattern-oriented framework
 ## What does patterns ?
 Patterns serve a whole lot of different, and infinitely adaptable, purposes.
 
-The `motif.js` framework is an implementation of the generative patterns concept, and so on **its main purpose is to create operational code**. But it does also package a variety of built-in features in the place of **commands**.
+The `motif.js` framework is an implementation of the generative patterns concept, and so on ...
 
-Commands can be browsed through the explorer.
+1. **Its main purpose is to create and maintain operational code.**
 
-While every pattern can implements its custom explorer, **`motif` exposes a generalist engine on which run its own explorer, as the `motif.js` application's entrypoint**.
+   The [explorers](explorer) serve as interface between users/developers and managed code.
 
-*Please see the `motif.explorer` documentation for the list of commands.*
+   Through the basic `explorer.cli.processor` and pattern instance's files :
 
-`/** List of motif.motif._commands */`
+   * Instantiate patterns using `_constructors` *(see, [Why not simply use `class`](Why-not-simply-use-`class`))*
+   * Check instances conformity to pattern's `_specs`, to reduce breaking changes pop
+
+1. **A global, but more conceptual, framework's purpose is to make code alive.**
+
+   Code can be *felt and formed* through [commands](command) exposed by explorers and which implement :
+
+   * The action of *retrieving* (list, get ...),
+   * The action of *updating content* (1..*),
+   * The action of *updating location* (1..*).
+
+1. **Identify patterns to concentrate attention in unique processors.**
+
+   Which accelerates code generation, is less prone to errors (by reducing repetition), and handle changes in a way more agile manner.
+
+1. **Black-box patterns by encapsulating logic (other patterns relations)**
 
 ## How to use patterns ?
 *See [How to use patterns ?](how-to-use-patterns) for the full tutorial.*
@@ -27,6 +42,7 @@ As previously said, `motif.js` pattern are not only descriptive. Let's see how.
 There is multiple interactive composable parts shared between packages, and so on, bundled with `motif motif`.
 
 ### The `hi explorer`
+*(To be renamed in `cli` explorer.)*
 
 1. Say `hi` to the `motif` pattern :
 
@@ -43,9 +59,10 @@ There is multiple interactive composable parts shared between packages, and so o
 
 ## Topics
 
-1. [**Patterns** and **instances** of pattern](./patterns-and-instances)
+1. [**Patterns**](pattern)
 
    * [Getting started with patterns](./getting-started-with-patterns), **getting started at all !**
+1. Pattern [**instances**](instance)
 1. Pattern **processor(s)**
 1. Pattern **occurrences**
 
