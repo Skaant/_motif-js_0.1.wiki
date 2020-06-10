@@ -1,5 +1,11 @@
 A *pattern* describes a **repetition of traits** shared by a set of individuals : its **instances**.
 
+It is made of three parts :
+
+* Pattern definition (description, configuration ...)
+* Pattern instances
+* Pattern instances processors (with the shape `processor(instance, ...params)`)
+
 ## Descriptive form
 A pattern is first **descriptive** [1].
 
