@@ -30,9 +30,11 @@ The `motif.js` framework is an implementation of the generative patterns concept
 
 1. **Identify patterns to concentrate attention in unique processors.**
 
+   *Jewel-code*
+
    Which accelerates code generation, is less prone to errors (by reducing repetition), and handle changes in a way more agile manner.
 
-1. **Black-box patterns by encapsulating logic (other patterns relations)**
+1. **Black-box patterns by encapsulating logic (other patterns relations) and providing documentation**
 
 ## How to use patterns ?
 *See [How to use patterns ?](how-to-use-patterns) for the full tutorial.*
