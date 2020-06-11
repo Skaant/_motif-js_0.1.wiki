@@ -1,9 +1,10 @@
-*Generated Wed Jun 10 2020 08:50:32 GMT+0200*
+*Generated Thu Jun 11 2020 06:46:22 GMT+0200*
 
-* Number of patterns identified : 10
+* Number of patterns identified : 12
 
 ## Patterns by id alphabetical order
 
+* [assertion](#assertion)
 * [command](#command)
 * [config](#config)
 * [constructor](#constructor)
@@ -11,9 +12,18 @@
 * [explorer](#explorer)
 * [file](#file)
 * [folder](#folder)
+* [instance](#instance)
 * [motif](#motif)
 * [processor](#processor)
 * [spec](#spec)
+
+
+## `assertion`
+
+*No description for this pattern yet.*
+
+
+
 
 
 ## `command`
@@ -88,9 +98,25 @@ Other explorers to be implemented are :
 
 
 
-## `motif`
+## `instance`
 
 *No description for this pattern yet.*
+
+
+
+
+
+## `motif`
+
+
+A *pattern* describes a **repetition of traits** shared by a set of individuals : its **instances**.
+
+Patterns is made of three parts :
+
+* Pattern definition (description, configuration ...)
+* Pattern instances
+* Pattern instances processors (with the shape `processor(instance, ...params)`)
+
 
 
 ### Explorers
@@ -113,7 +139,13 @@ These are mainly use inside `_motifs/<motif_id>/_processors` folders.
 
 ## `spec`
 
-*No description for this pattern yet.*
+
+*Specifications* make a list of assertions concerning :
+
+* Pattern definition,
+* Pattern instances,
+* Pattern processors.
+
 
 
 
