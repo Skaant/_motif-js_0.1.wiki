@@ -1,5 +1,5 @@
 
-> motif@0.1.0 start C:\Users\ruga0001\Documents\sources\motif-js
+> motif@0.1.0 start motif-js
 > node index.js "motif" "hi"
 
 # motif.js version 0.1.0
